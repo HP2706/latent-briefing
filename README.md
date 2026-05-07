@@ -5,6 +5,9 @@ sharing orchestrator context with a worker model by converting the orchestrator'
 text trajectory into the worker model's KV cache, then compacting that cache with
 task-guided attention signals.
 
+Original Ramp article thread:
+https://x.com/RampLabs/status/2042660310851449223
+
 The original article archive is included in `latent_briefing.md`, with downloaded
 article media under `post/`.
 
